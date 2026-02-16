@@ -1,0 +1,99 @@
+/* Testimonials (Bootstrap 5 optimized) */
+.testimonials {
+    position: relative;
+    margin: 2.5rem 0;
+}
+.testimonials .testimonials-title {
+    font-weight: 600;
+    margin-bottom: 1.75rem;
+}
+/* Card base (when card utilities not used) */
+.testimonial-item {
+    position: relative;
+}
+.testimonial-item.card {
+    border: 1px solid rgba(0,0,0,.075);
+}
+/* Quote text */
+.testimonial-quote p {
+    font-size: 1rem;
+    line-height: 1.55;
+}
+/* Avatar sizes (map to your option values) */
+.avatar-sm img { width:64px; height:64px; }
+.avatar-md img { width:96px; height:96px; }
+.avatar-lg img { width:128px; height:128px; }
+.testimonial-avatar img {
+    object-fit: cover;
+}
+/* Horizontal layouts */
+.avatar-pos-left .testimonial-body,
+.avatar-pos-right .testimonial-body {
+    text-align: left;
+}
+/* Rating */
+.testimonial-rating i {
+    margin-right: .15rem;
+    font-size: .95rem;
+}
+.testimonial-rating i:last-child { margin-right: 0; }
+/* Meta */
+.testimonial-meta {
+    margin-top: .25rem;
+}
+.testimonial-meta .sep {
+    color: rgba(0,0,0,.35);
+    padding: 0 .4rem;
+}
+/* Carousel adjustments */
+.testimonials .carousel {
+    padding-bottom: 2.25rem;
+}
+.testimonials .carousel-indicators [data-bs-target] {
+    background-color: rgba(0,0,0,.28);
+}
+.testimonials .carousel-indicators .active {
+    background-color: #212529;
+}
+.testimonials .carousel-indicators.indicators-lines [data-bs-target] {
+    width: 42px;
+    height: 4px;
+    border-radius: 2px;
+}
+.testimonials .carousel-indicators.indicators-dots [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+/* Accessibility focus states */
+.testimonials .carousel-control-prev:focus .fa,
+.testimonials .carousel-control-next:focus .fa,
+.testimonials .carousel-indicators [data-bs-target]:focus {
+    outline: 0;
+}
+/* Utility (optional soft shadow for plain style) */
+.testimonial-item:not(.card):not(.bg-dark):not(.bg-light) {
+    background: #fff;
+    border-radius: .5rem;
+    box-shadow: 0 .125rem .25rem rgba(0,0,0,.05);
+    padding: 1.5rem 1.25rem;
+}
+/* Responsive tweaks */
+@media (min-width: 768px) {
+    .testimonial-item:not(.card) {
+        padding: 2rem 2rem;
+    }
+}
+
+/* Show carousel prev/next only on hover/focus */
+.testimonials .carousel-control-prev,
+.testimonials .carousel-control-next {
+    opacity: 0;
+    transition: opacity .25s ease;
+}
+.testimonials .carousel:hover .carousel-control-prev,
+.testimonials .carousel:hover .carousel-control-next,
+.testimonials .carousel-control-prev:focus,
+.testimonials .carousel-control-next:focus {
+    opacity: 1;
+}

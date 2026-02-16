@@ -1,0 +1,54 @@
+.accordion {
+	border: 1px solid #cfcfcf;
+	clear: both;
+}
+
+.accordion .accordion-title {
+	position: relative;
+	font-size: 15px;
+	font-weight: bold;
+	color: #333333;
+	background: #f2f2f2;
+	padding: 15px 40px;
+	margin: 0;
+	cursor: pointer;
+	border-top: 1px solid #cfcfcf;
+}
+
+.accordion .accordion-title:focus {
+	outline: medium none;
+}
+
+.accordion .accordion-title:first-child {
+	border-top: none;
+}
+
+.accordion .accordion-title.ui-state-active {
+	background: none;
+}
+
+.accordion .accordion-title .ui-icon {
+	background: url("../img/plus-accordion.png") no-repeat;
+	position: absolute;
+	top: 20px;
+	left: 15px;
+	width: 8px;
+	height: 8px;
+}
+
+.accordion .accordion-title.ui-state-active .ui-icon {
+	background: url("../img/minus-accordion.png") no-repeat;
+	top: 22px;
+}
+
+.accordion .accordion-content {
+	padding: 0;
+}
+
+.accordion .accordion-content > p {
+	padding: 0 30px 20px 30px;
+}
+
+.accordion .accordion-content p:last-child {
+	margin-bottom: 0;
+}

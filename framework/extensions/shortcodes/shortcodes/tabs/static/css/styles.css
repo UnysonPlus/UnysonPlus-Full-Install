@@ -1,0 +1,54 @@
+/* General tab styles */
+.tabs-container .nav-tabs {
+    border-bottom: none;
+}
+
+.tabs-container .nav-link {
+    border-radius: .375rem; /* smooth rounded corners */
+    transition: all 0.2s ease-in-out;
+}
+
+.tabs-container .nav-link:hover {
+    background-color: #f8f9fa;
+    border-color: #dee2e6 #dee2e6 #fff;
+}
+
+/* Active tab styling */
+.tabs-container .nav-link.active {
+    color: #0d6efd;
+    background-color: #fff;
+    border-color: #dee2e6 #dee2e6 #fff;
+    font-weight: 500;
+}
+
+/* Vertical tabs */
+.tabs-container .row {
+    --bs-gutter-x: 0; /* remove default padding between columns */
+}
+
+.tabs-container .nav.flex-column .nav-link {
+    border: 1px solid #dee2e6;
+    border-left-width: 3px;
+    border-radius: 0;
+    text-align: left;
+	width: 100%;
+}
+
+.tabs-container .nav.flex-column .nav-link.active {
+    border-left-color: #0d6efd;
+    background-color: #f8f9fa;
+    font-weight: 600;
+}
+
+/* Content area */
+.tabs-container .tab-content {
+    border: 1px solid #dee2e6;
+    border-radius: .375rem;
+    padding: 1rem;
+    background-color: #fff;
+}
+
+.tabs-container .row .tab-content {
+    margin-top: 0; /* remove margin when vertical */
+    margin-left: 1rem;
+}
